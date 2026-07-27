@@ -1,0 +1,31 @@
+<svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer Dark Navy Ring -->
+  <circle cx="150" cy="150" r="140" fill="#1D3D59" />
+  
+  <!-- Outer Cream Separator Ring -->
+  <circle cx="150" cy="150" r="126" stroke="#F3EEE4" stroke-width="6" fill="none" />
+  
+  <!-- Middle Warm Rust Orange Ring -->
+  <circle cx="150" cy="150" r="110" stroke="#B83A24" stroke-width="22" fill="none" />
+  
+  <!-- Inner Cream Center Circle -->
+  <circle cx="150" cy="150" r="99" fill="#F3EEE4" />
+  <circle cx="150" cy="150" r="98" stroke="#1D3D59" stroke-width="2" fill="none" />
+  
+  <!-- Angled Navy Blue CBLOCK Banner -->
+  <g transform="rotate(-9, 150, 150)">
+    <rect x="15" y="112" width="270" height="76" rx="18" fill="#1D3D59" />
+    <text
+      x="150"
+      y="164"
+      text-anchor="middle"
+      fill="#F3EEE4"
+      font-family="Impact, 'Arial Black', sans-serif"
+      font-weight="900"
+      font-size="52"
+      letter-spacing="3"
+    >
+      C BLOCK
+    </text>
+  </g>
+</svg>

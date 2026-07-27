@@ -1,0 +1,6 @@
+{
+  "name": "CBLOCK - Specialty Coffee & Café",
+  "description": "Official CBLOCK Specialty Coffee & Cafe Operating System with real-time QR ordering, Admin, Kitchen, Waiter, and Cashier dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

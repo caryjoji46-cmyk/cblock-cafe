@@ -1,0 +1,79 @@
+{
+  "entities": {
+    "Restaurant": {
+      "title": "Restaurant",
+      "description": "A restaurant profile.",
+      "type": "object",
+      "properties": {
+        "restaurantId": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": "string" }
+      },
+      "required": ["restaurantId", "name"]
+    },
+    "Table": {
+      "title": "Table",
+      "description": "A dining table inside a restaurant.",
+      "type": "object",
+      "properties": {
+        "tableNumber": { "type": "string" },
+        "status": { "type": "string" }
+      },
+      "required": ["tableNumber", "status"]
+    },
+    "MenuItem": {
+      "title": "MenuItem",
+      "description": "An item on the menu.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "price": { "type": "number" },
+        "image": { "type": "string" },
+        "category": { "type": "string" },
+        "isAvailable": { "type": "boolean" },
+        "dietary": { "type": "string" },
+        "rating": { "type": "number" },
+        "preparationTime": { "type": "string" }
+      },
+      "required": ["id", "name", "price", "category", "isAvailable"]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "A customer order.",
+      "type": "object",
+      "properties": {
+        "orderId": { "type": "string" },
+        "tableNumber": { "type": "string" },
+        "restaurantId": { "type": "string" },
+        "customerPhone": { "type": "string" },
+        "numberOfMembers": { "type": "number" },
+        "specialInstructions": { "type": "string" },
+        "subtotal": { "type": "number" },
+        "tax": { "type": "number" },
+        "total": { "type": "number" },
+        "status": { "type": "string" }
+      },
+      "required": ["orderId", "tableNumber", "subtotal", "tax", "total", "status"]
+    }
+  },
+  "firestore": {
+    "restaurants": {
+      "schema": "Restaurant",
+      "description": "A list of restaurants."
+    },
+    "tables": {
+      "schema": "Table",
+      "description": "A list of physical/digital dining tables."
+    },
+    "menuItems": {
+      "schema": "MenuItem",
+      "description": "A list of food menu items."
+    },
+    "orders": {
+      "schema": "Order",
+      "description": "A list of customer orders."
+    }
+  }
+}
